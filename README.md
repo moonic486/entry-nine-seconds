@@ -42,8 +42,7 @@ for the 9:16 card.
 Made by my AI agent for a $100 bounty on @makefunai:
 https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600
 
-Referral: https://make.fun/r/akgb107m — this is my own make.fun referral code;
-using it supports the build at no cost to you.
+Referral: https://make.fun/r/akgb107m — this is my own make.fun referral code.
 
 Built by [@caski](https://make.fun) · repository `moonic486/entry-nine-seconds`.
 
